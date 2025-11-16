@@ -5,7 +5,7 @@ app.use(express.json());  // middleware to parse JSON
 
 const cors = require('cors')   // cross-origin resource sharing
 app.use(cors({    // firstly request is allowed from any port
-  origin: "http://localhost:3001", // your frontned  // now we make it strict by allowing it to accept requests from port no 3000 only
+  origin: "https://projfrontend-otw5.onrender.com", // your frontned  // now we make it strict by allowing it to accept requests from port no 3000 only
   credentials: true
 }))
 
